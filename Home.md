@@ -1,3 +1,3 @@
-# **Welcome to the Group_G_ScientificCalculator wiki!**
+# **Group_G_ScientificCalculator Documentation**
 
 
