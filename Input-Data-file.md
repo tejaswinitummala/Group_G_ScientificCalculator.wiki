@@ -4,7 +4,7 @@ Below are the needed requirements for the Input data file in order for the code 
 
 1. The Input data file must be a .txt file.
 
-2. The Input data file should be placed in the same folder where the source code is placed.
+2. The Input data file should be placed in the same folder where the executable file gets created (bin folder in this project).
 
 3. The contents of the Input Data file should satisfy the below requirements, 
 
