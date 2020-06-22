@@ -10,5 +10,6 @@ Below are the needed requirements for the Input data file in order for the code 
 
 * The file can contain any number of expressions.
 * Each expression should be present in separate lines(one below the other).
+* Each expression should have at least 2 operands with 1 operator.
 * After the last expression, an additional line stating "quit" should be added. 
 
