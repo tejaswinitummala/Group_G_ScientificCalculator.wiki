@@ -6,7 +6,7 @@ Below are links to the user and developer documentation.
 
 # Documentation
 
-* [User Documentation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/blob/dev/user_manual.md)
-* [Developer Documentation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/blob/dev/developer_manual.md)
+* [User Documentation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation)
+* [Developer Documentation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation)
 
 
