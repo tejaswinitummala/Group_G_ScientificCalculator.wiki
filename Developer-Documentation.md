@@ -1,11 +1,11 @@
 ## Table of contents
-* [Introduction](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#introduction)
-* [Requirements](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#requirements)
-* [How our Software works](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#how-our-software-works)
-* [Shunting yard Algorithm](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#shunting-yard-algorithm)
-* [Main features of the software](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#main-features-of-the-software)
-* [Program flow](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#program-flow)
-* [Program output](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/_edit#program-output)
+* [Introduction](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#introduction)
+* [Requirements](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#requirements)
+* [How our Software works](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#how-our-software-works)
+* [Shunting yard Algorithm](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#shunting-yard-algorithm)
+* [Main features of the software](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#main-features-of-the-software)
+* [Program flow](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#program-flow)
+* [Program output](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/Developer-Documentation/#program-output)
 
 
 
