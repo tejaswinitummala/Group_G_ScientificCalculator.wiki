@@ -1,11 +1,11 @@
 ## Table of contents
-* [Introduction](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#introduction)
-* [Installation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#installation)
-* [Usage](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#usage)
-* [How to write the input file](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#how-to-write-the-input-file)
-* [Error codes](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#error-codes)
-* [Cases where the program will not work properly](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#cases-where-the-program-will-not-work-properly)
-* [Program Output](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/_edit#program-output)
+* [Introduction](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation#introduction)
+* [Installation](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#installation)
+* [Usage](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#usage)
+* [How to write the input file](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#how-to-write-the-input-file)
+* [Error codes](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#error-codes)
+* [Cases where the program will not work properly](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#cases-where-the-program-will-not-work-properly)
+* [Program Output](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/wiki/User-Documentation/#program-output)
 
 
 
