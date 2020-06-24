@@ -15,7 +15,7 @@ The purpose of this calculator is to evaluate all lines of expressions from an i
 
 # Installation
 
-Installation steps are mentioned in [install.md](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/blob/dev/install.md#installation)
+Installation steps are mentioned in [install.md](https://github.com/tejaswinitummala/Group_G_ScientificCalculator/blob/master/install.md#installation)
 
 # Usage
 
